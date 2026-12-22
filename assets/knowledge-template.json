@@ -1,0 +1,30 @@
+{
+  "knowledge_id": "dataset_001",
+  "dataset": "dataset name",
+  "device_type": "equipment and component",
+  "category": "measurement | mechanism | operating_condition | signal_response | monitoring | industrial_context",
+  "knowledge_text": "English engineering statement including essential operating conditions.",
+  "related_fields": [
+    "documented signal or unknown"
+  ],
+  "relevance_role": "direct_measurement | mechanism | operating_context | industrial_background",
+  "operating_context": "Equipment, duty, load, environment and time scale when known",
+  "input_and_model_relevance": "Connection to measured channels, windows, representations and knowledge interface",
+  "conditions": "Applicability, assumptions and meaningful limitations",
+  "applicable_subsets": [
+    "subset name or unknown"
+  ],
+  "evidence_setting": "industrial_field | manufacturer | laboratory | simulation | dataset_documentation | other",
+  "sources": [
+    {
+      "title": "source title",
+      "url": "https://example.org",
+      "location": "section or page",
+      "evidence": "Concise source-grounded support",
+      "accessed": "YYYY-MM-DD"
+    }
+  ],
+  "selection_rationale": "Industrial value, input relevance and contribution",
+  "verification_status": "pending",
+  "verification_note": "Source review and unresolved input provenance"
+}

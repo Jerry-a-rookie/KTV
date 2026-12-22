@@ -1,0 +1,9 @@
+{
+  "mode": "single",
+  "default": {
+    "base_url": "https://api.deepseek.com",
+    "model_env": "DEEPSEEK_MODEL",
+    "key_env": "DEEPSEEK_API_KEY"
+  },
+  "rounds": 2
+}

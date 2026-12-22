@@ -1,0 +1,9 @@
+{
+  "mode": "single",
+  "default": {
+    "base_url": "https://api.openai.com/v1",
+    "model_env": "OPENAI_MODEL",
+    "key_env": "OPENAI_API_KEY"
+  },
+  "rounds": 2
+}

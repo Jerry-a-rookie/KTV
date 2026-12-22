@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "properties": {
+    "queries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "enum": [
+              "Equipment & Function",
+              "Operating Conditions",
+              "Failure Mechanisms",
+              "Signal Responses",
+              "Confounding Factors",
+              "Monitoring Practices",
+              "Maintenance Context"
+            ]
+          },
+          "query": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "topic",
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "queries"
+  ],
+  "additionalProperties": false
+}

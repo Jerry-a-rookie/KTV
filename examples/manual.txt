@@ -1,0 +1,1 @@
+For this simulated bearing rig, compare vibration amplitudes only at matched shaft speeds. The accelerometer measures radial acceleration.

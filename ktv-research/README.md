@@ -1,0 +1,7 @@
+# KTV research-code snapshot
+
+This folder contains selected scripts used in the expanded-knowledge analysis batch. `run_fair_wave_rp_30.py` defines the knowledge-guided model and imports `run_knowledge_dualview.py`, `run_dualview.py`, and `run_chronos_siglip.py`. Scripts retain their historical structure and should be reviewed before use in a new environment.
+
+The scripts expect a CUDA-enabled PyTorch environment, compatible Python packages, separately obtained input arrays, and local pretrained Chronos and SigLIP model files. `RUL_DATA`, `RUL_KNOWLEDGE_DIR`, `CHRONOS_DIR`, and `SIGLIP_DIR` can select their locations. Copies of the same precomputed knowledge files are included under `knowledge/cmapss/` and `knowledge/xjtu_sy/`, matching the historical scripts' expected directory names. The workbench uses `../knowledge/`. The scripts also require PyTorch and the `chronos` Python package, in addition to the packages listed in `requirements.txt`. The code's default paths are relative to this directory. Historical third-party data and model weights are not bundled; obtain and use them under their own terms.
+
+This snapshot was associated with the expanded-knowledge analysis batch. Its relationship to every result in the manuscript has not been established; it should not be represented as a verified reproduction of the manuscript's main table. The root workbench runs independently of this folder.

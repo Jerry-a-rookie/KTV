@@ -1,0 +1,13 @@
+numpy==2.2.5
+pillow==11.2.1
+transformers==4.57.6
+accelerate==1.10.1
+safetensors==0.8.0
+einops>=0.7,<1
+pandas>=2,<4
+reformer-pytorch
+matplotlib==3.10.9
+scipy==1.17.1
+pydantic==2.12.5
+tqdm==4.67.1
+scikit-learn==1.6.1

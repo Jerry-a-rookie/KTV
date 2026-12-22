@@ -1,0 +1,186 @@
+{
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "topic": {
+            "enum": [
+              "Equipment & Function",
+              "Operating Conditions",
+              "Failure Mechanisms",
+              "Signal Responses",
+              "Confounding Factors",
+              "Monitoring Practices",
+              "Maintenance Context"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "conditions": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "device_type": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "operating_context": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "input_and_model_relevance": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "selection_rationale": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "time_scale": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "related_fields": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "applicable_subsets": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "category": {
+            "enum": [
+              "measurement",
+              "mechanism",
+              "operating_condition",
+              "signal_response",
+              "monitoring",
+              "industrial_context"
+            ]
+          },
+          "relevance_role": {
+            "enum": [
+              "direct_measurement",
+              "mechanism",
+              "operating_context",
+              "industrial_background"
+            ]
+          },
+          "evidence_setting": {
+            "enum": [
+              "industrial_field",
+              "manufacturer",
+              "laboratory",
+              "simulation",
+              "dataset_documentation",
+              "other"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "topic",
+          "claim",
+          "conditions",
+          "source",
+          "quote",
+          "device_type",
+          "location",
+          "operating_context",
+          "input_and_model_relevance",
+          "selection_rationale",
+          "time_scale",
+          "related_fields",
+          "applicable_subsets",
+          "category",
+          "relevance_role",
+          "evidence_setting"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "hypothesis": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "alternative": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "training_check": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "hypothesis",
+          "alternative",
+          "training_check"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "entries",
+    "gaps",
+    "hypotheses"
+  ],
+  "additionalProperties": false
+}

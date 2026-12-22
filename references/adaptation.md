@@ -1,0 +1,9 @@
+# Adapting to unfamiliar data and models
+
+Start from available artifacts, not a predefined list of datasets, sensors, modalities or architectures. With data alone, inspect structure and associated project materials. With an additional human description, use that context to guide discovery and record its provenance. If data or code is absent, develop a provisional research plan and identify missing information.
+
+Map the input to physical questions: what is measured, on what component, at what time scale and under which conditions? Identify preprocessing that changes units, amplitude, alignment, frequency content or relative scale. If sampling or channel identity is unknown, analyze sequence-relative patterns and seek documentation; do not invent physical units or labels. For images, inspect actual generation, normalization, interpolation and resizing before mapping engineering mechanisms to possible visible patterns. A visual pattern need not be a unique fault signature.
+
+Trace available model inputs, feature extraction, fusion, knowledge interface and output. For unfamiliar architectures document the actual interface and use a model-agnostic input/representation/knowledge map; do not force a Query-Key-Value design. If a model is absent or opaque, still develop a device-level evidence library. Label knowledge as directly related to measurement, mechanism, operating context or industrial background.
+
+Examples are starting points: multivariate engine windows suggest component, operating-condition and coupled-variable searches; bearing vibration suggests impacts, transmission, load, noise and measurement direction. For other devices construct their own signal and mechanism map. Consider realistic duty cycles and industrial practice. Quantitative findings from one rig need not transfer directly to another.

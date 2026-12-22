@@ -1,0 +1,17 @@
+{
+  "mode": "multi",
+  "default": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model_env": "LOCAL_MODEL"
+  },
+  "agents": {},
+  "rounds": 3,
+  "search": {
+    "enabled": true,
+    "queries_per_round": 7,
+    "results_per_query": 3,
+    "extract_per_query": 1,
+    "chars_per_source": 4500,
+    "domains": []
+  }
+}

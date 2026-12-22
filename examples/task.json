@@ -1,0 +1,7 @@
+{
+  "dataset": "Synthetic bearing example",
+  "objective": "Identify limitations on vibration trend comparisons for RUL",
+  "documents": {
+    "manual": "manual.txt"
+  }
+}
